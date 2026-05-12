@@ -1,0 +1,289 @@
+{
+  "name": "Kingdom of Valedorn",
+  "year": 1836,
+  "month": 1,
+  "government_type": "Absolute Monarchy",
+  "government_ideology": "Monarchism",
+  "ruler_name": "King Aurelian IV",
+  "treasury": 100.0,
+  "stability": 78.0,
+  "legitimacy": 82.0,
+  "food_supply": 105.0,
+  "industrialization": 28.0,
+  "press_freedom": 32.0,
+  "censorship": 58.0,
+  "repression": 42.0,
+  "corruption": 36.0,
+  "population_groups": [
+    {
+      "name": "Peasants",
+      "size": 2600000,
+      "productivity": 46,
+      "happiness": 62,
+      "radicalism": 18,
+      "literacy": 24,
+      "unemployment": 6,
+      "wages": 42,
+      "ideology_support": {
+        "Monarchism": 43,
+        "Conservatism": 27,
+        "Liberalism": 7,
+        "Socialism": 8,
+        "Communism": 3,
+        "Nationalism": 10,
+        "Ultranationalism": 2
+      }
+    },
+    {
+      "name": "Workers",
+      "size": 820000,
+      "productivity": 61,
+      "happiness": 48,
+      "radicalism": 34,
+      "literacy": 48,
+      "unemployment": 12,
+      "wages": 36,
+      "ideology_support": {
+        "Monarchism": 24,
+        "Conservatism": 14,
+        "Liberalism": 13,
+        "Socialism": 24,
+        "Communism": 9,
+        "Nationalism": 12,
+        "Ultranationalism": 4
+      }
+    },
+    {
+      "name": "Aristocrats",
+      "size": 75000,
+      "productivity": 80,
+      "happiness": 76,
+      "radicalism": 8,
+      "literacy": 86,
+      "unemployment": 2,
+      "wages": 95,
+      "ideology_support": {
+        "Monarchism": 58,
+        "Conservatism": 28,
+        "Liberalism": 4,
+        "Socialism": 1,
+        "Communism": 0,
+        "Nationalism": 8,
+        "Ultranationalism": 1
+      }
+    },
+    {
+      "name": "Clergy",
+      "size": 120000,
+      "productivity": 42,
+      "happiness": 69,
+      "radicalism": 10,
+      "literacy": 74,
+      "unemployment": 3,
+      "wages": 55,
+      "ideology_support": {
+        "Monarchism": 50,
+        "Conservatism": 34,
+        "Liberalism": 4,
+        "Socialism": 2,
+        "Communism": 0,
+        "Nationalism": 9,
+        "Ultranationalism": 1
+      }
+    },
+    {
+      "name": "Students",
+      "size": 160000,
+      "productivity": 22,
+      "happiness": 52,
+      "radicalism": 39,
+      "literacy": 92,
+      "unemployment": 9,
+      "wages": 28,
+      "ideology_support": {
+        "Monarchism": 18,
+        "Conservatism": 9,
+        "Liberalism": 38,
+        "Socialism": 14,
+        "Communism": 6,
+        "Nationalism": 11,
+        "Ultranationalism": 4
+      }
+    },
+    {
+      "name": "Soldiers",
+      "size": 180000,
+      "productivity": 35,
+      "happiness": 57,
+      "radicalism": 22,
+      "literacy": 51,
+      "unemployment": 1,
+      "wages": 49,
+      "ideology_support": {
+        "Monarchism": 36,
+        "Conservatism": 20,
+        "Liberalism": 6,
+        "Socialism": 3,
+        "Communism": 1,
+        "Nationalism": 26,
+        "Ultranationalism": 8
+      }
+    },
+    {
+      "name": "Merchants",
+      "size": 230000,
+      "productivity": 74,
+      "happiness": 64,
+      "radicalism": 16,
+      "literacy": 69,
+      "unemployment": 4,
+      "wages": 67,
+      "ideology_support": {
+        "Monarchism": 27,
+        "Conservatism": 22,
+        "Liberalism": 32,
+        "Socialism": 4,
+        "Communism": 1,
+        "Nationalism": 12,
+        "Ultranationalism": 2
+      }
+    }
+  ],
+  "characters": [
+    {
+      "name": "King Aurelian IV",
+      "role": "Monarch",
+      "ideology": "Monarchism",
+      "ambition": 68,
+      "loyalty": 100,
+      "charisma": 54,
+      "popularity": 63,
+      "power": 95,
+      "corruption": 22
+    },
+    {
+      "name": "Duke Viktor Halden",
+      "role": "Prime Minister",
+      "ideology": "Conservatism",
+      "ambition": 72,
+      "loyalty": 71,
+      "charisma": 43,
+      "popularity": 38,
+      "power": 76,
+      "corruption": 61
+    },
+    {
+      "name": "General Marius Orvek",
+      "role": "Chief of the Army",
+      "ideology": "Nationalism",
+      "ambition": 79,
+      "loyalty": 52,
+      "charisma": 58,
+      "popularity": 49,
+      "power": 88,
+      "corruption": 28
+    },
+    {
+      "name": "Elena Vask",
+      "role": "Liberal Journalist",
+      "ideology": "Liberalism",
+      "ambition": 61,
+      "loyalty": 24,
+      "charisma": 74,
+      "popularity": 44,
+      "power": 18,
+      "corruption": 7
+    },
+    {
+      "name": "Nikolai Saren",
+      "role": "Factory Organizer",
+      "ideology": "Socialism",
+      "ambition": 84,
+      "loyalty": 18,
+      "charisma": 71,
+      "popularity": 37,
+      "power": 21,
+      "corruption": 12
+    },
+    {
+      "name": "Rudolf Karr",
+      "role": "Radical Veteran",
+      "ideology": "Ultranationalism",
+      "ambition": 88,
+      "loyalty": 26,
+      "charisma": 63,
+      "popularity": 29,
+      "power": 25,
+      "corruption": 19
+    }
+  ],
+  "parties": [
+    {
+      "name": "Crown Loyalty League",
+      "ideology": "Monarchism",
+      "support": 34.0,
+      "militancy": 12.0,
+      "legality": "Legal"
+    },
+    {
+      "name": "Royal Conservative Union",
+      "ideology": "Conservatism",
+      "support": 22.0,
+      "militancy": 8.0,
+      "legality": "Legal"
+    }
+  ],
+  "media": [
+    {
+      "name": "The Royal Gazette",
+      "ideology": "Monarchism",
+      "reach": 72,
+      "credibility": 48,
+      "state_owned": true,
+      "censorship_pressure": 70
+    },
+    {
+      "name": "The Valedorn Observer",
+      "ideology": "Liberalism",
+      "reach": 34,
+      "credibility": 66,
+      "state_owned": false,
+      "censorship_pressure": 44
+    },
+    {
+      "name": "Workers' Bell",
+      "ideology": "Socialism",
+      "reach": 18,
+      "credibility": 53,
+      "state_owned": false,
+      "censorship_pressure": 68
+    }
+  ],
+  "foreign_countries": [
+    {
+      "name": "Republic of Armandia",
+      "relation": 48,
+      "trade_value": 2.2,
+      "ideology": "Liberalism"
+    },
+    {
+      "name": "Empire of Korsavia",
+      "relation": 65,
+      "trade_value": 3.4,
+      "ideology": "Monarchism"
+    },
+    {
+      "name": "Union of Brask",
+      "relation": 18,
+      "trade_value": 1.2,
+      "ideology": "Socialism"
+    }
+  ],
+  "prisons": {
+    "capacity": 22000,
+    "criminals": 14300,
+    "political_prisoners": 1100,
+    "brutality": 49,
+    "reform_level": 22
+  }
+}
